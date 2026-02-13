@@ -1,0 +1,48 @@
+%YAML:1.0
+
+# =========================
+# Camera Model
+# =========================
+Camera.type: "PinHole"
+
+# Image size
+Camera.width: 640
+Camera.height: 480
+
+# Camera calibration
+Camera.fx: 608.70938587
+Camera.fy: 609.53448052
+Camera.cx: 320.86059615
+Camera.cy: 233.35762407
+
+Camera.k1: 0.12121399
+Camera.k2: -0.10848608
+Camera.p1: -0.00096443
+Camera.p2: 0.00181443
+Camera.k3: -0.55334131
+
+Camera.fps: 15.0
+Camera.RGB: 1
+
+# =========================
+# ORB Parameters
+# =========================
+ORBextractor.nFeatures: 800
+ORBextractor.scaleFactor: 1.2
+ORBextractor.nLevels: 8
+ORBextractor.iniThFAST: 20
+ORBextractor.minThFAST: 7
+
+# =========================
+# Viewer (можно отключить)
+# =========================
+Viewer.KeyFrameSize: 0.05
+Viewer.KeyFrameLineWidth: 1
+Viewer.GraphLineWidth: 0.9
+Viewer.PointSize: 2
+Viewer.CameraSize: 0.08
+Viewer.CameraLineWidth: 3
+Viewer.ViewpointX: 0
+Viewer.ViewpointY: -0.7
+Viewer.ViewpointZ: -1.8
+Viewer.ViewpointF: 500

@@ -1,0 +1,50 @@
+%YAML:1.0
+
+#--------------------------------------------------------------------------------------------
+# Camera Parameters (Monocular)
+#--------------------------------------------------------------------------------------------
+
+Camera.type: "PinHole"
+Camera.model: "Pinhole"
+
+Camera.width: 2592
+Camera.height: 1944
+
+Camera.fx: 2395.61912
+Camera.fy: 2401.14308
+Camera.cx: 1294.82617
+Camera.cy: 962.867569
+
+Camera.k1: 0.130267804
+Camera.k2: -0.324477086
+Camera.p1: 0.000285776
+Camera.p2: 0.000315736
+Camera.k3: 0.0550545857
+
+Camera.fps: 30.0
+Camera.RGB: 1
+
+#--------------------------------------------------------------------------------------------
+# ORB Parameters
+#--------------------------------------------------------------------------------------------
+
+ORBextractor.nFeatures: 1200
+ORBextractor.scaleFactor: 1.2
+ORBextractor.nLevels: 8
+ORBextractor.iniThFAST: 20
+ORBextractor.minThFAST: 7
+
+#--------------------------------------------------------------------------------------------
+# Viewer Parameters
+#--------------------------------------------------------------------------------------------
+
+Viewer.KeyFrameSize: 0.05
+Viewer.KeyFrameLineWidth: 1.0
+Viewer.GraphLineWidth: 0.9
+Viewer.PointSize: 2.0
+Viewer.CameraSize: 0.08
+Viewer.CameraLineWidth: 3.0
+Viewer.ViewpointX: 0.0
+Viewer.ViewpointY: -0.7
+Viewer.ViewpointZ: -1.8
+Viewer.ViewpointF: 500.0
